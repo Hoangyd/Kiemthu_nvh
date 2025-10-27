@@ -1,4 +1,8 @@
 def tinh_chiphi(age, h):
+    # kiểm tra kiểu dữ liệu
+    if not isinstance(age, int) or not isinstance(h, int):
+        return "Dữ liệu nhập vào phải là số nguyên"
+
     # kiểm tra hợp lệ
     if age < 13 or age > 30 or h <= 0 or h > 8:
         return "Không hợp lệ"
